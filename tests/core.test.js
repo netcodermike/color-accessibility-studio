@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import * as c from '../dist/core.js';
+test('WCAG reference ratios and invalid colors',()=>{assert.equal(c.contrast('#000000','#ffffff'),21);assert.equal(c.contrast('#123456','#123456'),1);assert.equal(c.assess('#777777','#ffffff').normalAA,false);assert.throws(()=>c.rgb('red'));assert.ok(Math.abs(c.luminance('#ffffff')-1)<1e-9)});
