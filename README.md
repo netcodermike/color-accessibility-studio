@@ -8,7 +8,7 @@ Compare WCAG contrast pairs, preview text sizes, and export accessible color tok
 
 - WCAG relative luminance and contrast ratios
 - AA/AAA normal and large text checks
-- Live preview, color swapping and CSS tokens
+- Live preview, luminance meters, foreground suggestions, color swapping and CSS tokens
 
 ## Requirements
 
@@ -22,7 +22,7 @@ npm test
 npm start
 ```
 
-Open http://127.0.0.1:8080 in a modern browser. TypeScript source compiles to `dist/` when running `npm test` or `npm run build`. Start audio with an explicit button click.
+Open http://127.0.0.1:8080 in a modern browser. TypeScript source compiles to `dist/` when running `npm test` or `npm run build`. Choose a contrast target to suggest a nearby foreground shade or tint against the existing background. Apply it to the preview before exporting your colors. [WCAG contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 ## Usage and examples
 
